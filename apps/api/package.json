@@ -12,7 +12,7 @@
   "dependencies": {
     "@acme/core": "workspace:*",
     "@acme/db": "workspace:*",
-    "next": "^15.5.9",
+    "next": "^15.5.29",
     "react": "^19.2.1",
     "react-dom": "^19.2.1"
   },
@@ -21,6 +21,6 @@
     "@types/react": "^19.2.7",
     "bcryptjs": "^3.0.3",
     "typescript": "^5.9.3",
-    "vitest": "^3.2.4"
+    "vitest": "^4.1.12"
   }
 }
